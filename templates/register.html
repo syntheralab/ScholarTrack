@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Registrasi Mahasiswa</title>
+</head>
+
+<body>
+
+    <h1>Registrasi Mahasiswa</h1>
+
+    <form method="POST">
+
+        <label>NIM</label><br>
+        <input type="text" name="nim" required><br><br>
+
+        <label>Nama</label><br>
+        <input type="text" name="nama" required><br><br>
+
+        <label>Password</label><br>
+        <input type="password" name="password" required><br><br>
+
+        <label>IPK</label><br>
+        <input type="number" step="0.01" min="0" max="4" name="ipk" required><br><br>
+
+        <label>Penghasilan Bulanan (Rp)</label><br>
+        <input type="number" min="0" name="penghasilan" placeholder="Contoh: 3500000" required><br><br>
+
+        <label>Jumlah Tanggungan</label><br>
+        <input type="number" min="0" name="tanggungan" required><br><br>
+        <p>TES FORM</p>
+        <button type="submit">DAFTAR SEKARANG</button>
+    </form>
+
+</body>
+
+</html>
